@@ -3,150 +3,240 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Projo | ההזדמנות שלכם לגדול חכם</title>
-    <meta name="description" content="גישה בלעדית לטאלנטים מובילים, ניהול פרויקטים צמוד, ומעטפת משפטית ופיננסית מלאה — כדי שתוכלו להתמקד בצמיחת העסק.">
-    <meta property="og:title" content="Projo | ההזדמנות שלכם לגדול חכם">
-    <meta property="og:description" content="מיזם שישנה את הדרך שבה עסקים עובדים עם פרילנסרים.">
+    <title>Projo | הידע שלכם שווה כבר היום</title>
+    <meta name="description" content="מחברים טאלנטים להזדמנויות. Projo ניסיון ראשון בשוק העבודה, פרויקטים מתאימים ותשלום הוגן.">
+    <meta property="og:title" content="Projo | הידע שלכם שווה כבר היום">
+    <meta property="og:description" content="מחברים טאלנטים להזדמנויות. Projo ניסיון ראשון בשוק העבודה, פרויקטים מתאימים ותשלום הוגן.">
     <meta property="og:type" content="website">
     <meta property="og:locale" content="he_IL">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600;700&family=Heebo:wght@300;400;700&display=swap&subset=latin,hebrew" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
             theme: {
                 extend: {
-                    fontFamily: {
-                        sans: ['Assistant', 'sans-serif'],
-                        heading: ['Heebo', 'sans-serif'],
+                    colors: {
+                        ink: "#0b1220",
+                        soft: "#5f6b85",
+                        line: "#e6eaf2",
+                        panel: "#f8fafd",
+                        accent: "#2563eb",
+                        neon: "#38bdf8"
                     },
-                    maxWidth: {
-                        container: '72rem',
-                    },
-                    animation: {
-                        'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
-                    },
-                    keyframes: {
-                        fadeInUp: {
-                            '0%': { opacity: '0', transform: 'translateY(20px)' },
-                            '100%': { opacity: '1', transform: 'translateY(0)' },
-                        }
+                    boxShadow: {
+                        premium: "0 20px 50px -30px rgba(11, 18, 32, 0.45)",
+                        glow: "0 0 0 1px rgba(56,189,248,0.18), 0 18px 40px -20px rgba(37,99,235,0.45)"
                     }
                 }
             }
-        }
+        };
     </script>
     <style>
-        :root {
-            color-scheme: dark;
+        html {
+            scroll-behavior: smooth;
         }
         body {
-            background: radial-gradient(circle at top right, #1e293b, #0f172a, #020617);
-            color: #f8fafc;
+            font-family: "Assistant", sans-serif;
+            background:
+                radial-gradient(1200px 600px at 15% -20%, rgba(37, 99, 235, 0.18), transparent 60%),
+                radial-gradient(900px 500px at 85% 0%, rgba(56, 189, 248, 0.14), transparent 58%),
+                linear-gradient(180deg, #f7faff 0%, #eef4ff 45%, #f7fbff 100%);
         }
-        .glass {
-            background: rgba(255, 255, 255, 0.03);
-            backdrop-filter: blur(12px);
-            border: 1px solid rgba(255, 255, 255, 0.1);
+        @keyframes hero-fade-up {
+            from {
+                opacity: 0;
+                transform: translateY(22px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
         }
-        .glass:hover {
-            background: rgba(255, 255, 255, 0.06);
-            border-color: rgba(255, 255, 255, 0.2);
+        .hero-reveal {
+            opacity: 0;
+            animation: hero-fade-up 0.75s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+        }
+        .hero-reveal:nth-child(1) {
+            animation-delay: 0.06s;
+        }
+        .hero-reveal:nth-child(2) {
+            animation-delay: 0.16s;
+        }
+        .hero-reveal:nth-child(3) {
+            animation-delay: 0.26s;
+        }
+        .hero-reveal:nth-child(4) {
+            animation-delay: 0.36s;
+        }
+        .hero-reveal:nth-child(5) {
+            animation-delay: 0.46s;
+        }
+        .projo-mark {
+            font-family: "Assistant", system-ui, sans-serif;
+            display: inline-flex;
+            direction: ltr;
+            align-items: flex-end;
+            gap: 0.02em;
+            line-height: 1;
+            letter-spacing: -0.02em;
+        }
+        .projo-mark .pj-letter {
+            font-weight: 800;
+        }
+        .projo-mark .pj-j-stack {
+            position: relative;
+            display: inline-flex;
+            flex-direction: column;
+            align-items: center;
+        }
+        .projo-mark .pj-chevron {
+            margin-bottom: 0.15rem;
+            width: 1.15rem;
+            height: 0.55rem;
+            color: #38bdf8;
+        }
+        .flow-text {
+            text-wrap: pretty;
+            word-break: normal;
+            line-height: 1.75;
+        }
+        .flow-text-tight {
+            text-wrap: balance;
+            word-break: normal;
         }
     </style>
 </head>
-<body class="font-sans antialiased selection:bg-blue-500/30">
+<body class="text-ink antialiased">
 
-    <!-- Header (matches app/page.tsx nav) -->
-    <nav class="fixed z-50 w-full glass py-4">
-        <div class="mx-auto flex max-w-container items-center justify-between px-6">
-            <div class="bg-gradient-to-l from-blue-400 to-indigo-400 bg-clip-text font-heading text-2xl font-bold text-transparent">
-                Projo
+    <main>
+        <section id="hero" class="relative overflow-hidden bg-[#030712]">
+            <div class="pointer-events-none absolute inset-0">
+                <div class="absolute left-1/2 top-8 h-72 w-72 -translate-x-1/2 rounded-full bg-cyan-400/20 blur-3xl"></div>
+                <div class="absolute right-10 top-0 h-56 w-56 rounded-full bg-blue-500/20 blur-3xl"></div>
             </div>
-            <a href="#contact" class="rounded-full bg-blue-600 px-5 py-2 font-semibold text-white transition-all hover:bg-blue-500">
-                הגשת מועמדות להצטרפות
-            </a>
-        </div>
-    </nav>
 
-    <!-- Hero -->
-    <section class="animate-fade-in-up px-6 pb-20 pt-32 text-center">
-        <div class="mb-6 inline-block rounded-full border border-blue-500/30 bg-blue-500/20 px-4 py-1.5 text-sm font-semibold text-blue-300">
-            🚀 פותחים הרשמה למחזור הראשון
+            <div class="relative mx-auto max-w-6xl px-6 pb-16 pt-12 md:px-10 md:pt-16">
+                <header class="mb-16 flex items-center justify-between border-b border-white/10 pb-6">
+                    <a href="#hero" class="text-xl font-extrabold tracking-wide text-white transition hover:text-cyan-200" aria-label="דף הבית">pj</a>
+                    <a href="#lead" class="rounded-full border border-white/20 bg-white/5 px-5 py-2 text-sm font-semibold text-slate-200 transition hover:border-cyan-300 hover:text-cyan-200">יצירת קשר</a>
+                </header>
+
+                <div class="mx-auto max-w-2xl text-center">
+                    <div class="hero-reveal mb-10 flex justify-center" role="img" aria-label="Projo">
+                        <div class="projo-mark scale-110 text-[2.75rem] text-white md:scale-125 md:text-[3.25rem]">
+                            <span class="pj-letter">P</span><span class="pj-letter">r</span><span class="pj-letter">o</span>
+                            <span class="pj-j-stack">
+                                <svg class="pj-chevron" viewBox="0 0 24 14" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                                    <path fill="currentColor" d="M12 2 L22 14 H2 Z"></path>
+                                </svg>
+                                <span class="pj-letter">j</span>
+                            </span>
+                            <span class="pj-letter">o</span>
+                        </div>
+                    </div>
+                    <h1 class="hero-reveal flow-text-tight mb-5 text-4xl font-extrabold leading-tight text-white md:text-5xl">הידע שלכם שווה כבר היום</h1>
+                    <p class="hero-reveal flow-text mb-10 text-lg leading-relaxed text-slate-300 md:text-xl">מחברים טאלנטים להזדמנויות</p>
+                    <div class="hero-reveal flex flex-wrap items-center justify-center gap-4">
+                        <a href="#lead" class="inline-flex rounded-full bg-gradient-to-l from-accent to-neon px-7 py-3 text-base font-bold text-white shadow-glow transition hover:-translate-y-0.5 hover:opacity-95">השאירו פרטים</a>
+                        <a href="#platform" class="inline-flex rounded-full border border-white/25 px-6 py-3 text-base font-semibold text-slate-200 transition hover:border-cyan-300 hover:text-cyan-200">ספרו לי עוד</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="platform" class="scroll-mt-8 border-t border-white/10 bg-[#0a101f] py-16 md:scroll-mt-10 md:py-20">
+            <div class="mx-auto max-w-2xl px-6 text-center md:px-10">
+                <div class="space-y-5 text-base leading-relaxed text-slate-300 md:text-lg">
+                    <p class="flow-text-tight text-lg font-semibold text-white md:text-xl">
+                        דורשים מכם ניסיון כבר למשרה ראשונה?
+                        <span class="mt-2 block font-semibold text-cyan-100 md:text-xl">גם אנחנו היינו שם.</span>
+                    </p>
+                    <p class="flow-text">
+                        <span class="font-semibold text-cyan-300">Projo</span>
+                        מחברת טאלנטים צעירים להזדמנויות אמיתיות, עם פרויקטים שמתאימים ליכולות שלכם, צבירת ניסיון והכנסה מהמקצוע כבר עכשיו.
+                    </p>
+                    <p class="flow-text font-bold text-white">אל תחכו, השאירו פרטים.</p>
+                </div>
+                <div class="mt-8 flex justify-center">
+                    <ul class="inline-block max-w-xl list-inside list-disc space-y-3 text-center text-sm text-slate-100 marker:text-cyan-400 md:text-base">
+                        <li class="flow-text px-2">חיבור מדויק בין טאלנטים לפרויקטים רלוונטיים.</li>
+                        <li class="flow-text px-2">צבירת ניסיון מעשי בסביבת עבודה אמיתית.</li>
+                        <li class="flow-text px-2">תהליך עבודה ברור, שקוף ומבוסס תוצאות.</li>
+                    </ul>
+                </div>
+                <div class="mt-10 flex justify-center">
+                    <a href="#lead" class="inline-flex rounded-full bg-gradient-to-l from-accent to-neon px-8 py-3 text-base font-bold text-white shadow-glow transition hover:-translate-y-0.5 hover:opacity-95">השאירו פרטים</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contact" class="border-t border-slate-200 bg-white py-16 md:py-20">
+            <div class="mx-auto max-w-4xl px-6 md:px-14">
+                <div id="about" class="scroll-mt-8 space-y-6 pb-4 text-center md:scroll-mt-10 md:space-y-8 md:pb-8">
+                    <p class="flow-text mx-auto max-w-3xl text-base leading-[1.95] text-soft md:text-lg md:leading-[2.05]">
+                        יש רגע כזה בקריירה שבו אתם יודעים שיש לכם מה לתת, אבל ההזדמנויות פשוט לא מגיעות בקלות. לפעמים זה סטודנט שמחפש ניסיון ראשון, ולפעמים זה פרילנסר שמחפש לקוחות יציבים ופרויקטים איכותיים יותר.
+                    </p>
+                    <p class="flow-text mx-auto max-w-3xl text-base leading-[1.95] text-soft md:text-lg md:leading-[2.05]">
+                        <span class="font-semibold text-ink">פרוג'ו</span>
+                        נולדה בדיוק בשביל הרגע הזה: לחבר בין טאלנטים לבין עסקים שצריכים עבודה אמיתית, בפרויקטים נקודתיים או בשיתופי פעולה מתמשכים. כאן לא מחכים שיתנו לכם צאנס… אם הגעתם עד לכאן, כנראה שזה הזמן שלכם להתחיל.
+                    </p>
+                </div>
+
+                <div id="lead" class="scroll-mt-10 border-t border-slate-100 pt-14 md:scroll-mt-12 md:pt-16">
+                    <div class="mb-8 text-center">
+                        <h2 class="flow-text-tight mb-2 text-3xl font-extrabold text-ink md:text-4xl">בואו נכיר</h2>
+                    </div>
+
+                    <form action="https://formspree.io/f/xwvyrgzk" method="POST" class="relative mx-auto max-w-2xl space-y-5 rounded-3xl border border-slate-200 bg-white p-7 shadow-premium md:p-8">
+                        <input type="hidden" name="_subject" value="Projo — פנייה מהדף נחיתה">
+                        <input type="hidden" name="_next" value="https://clients-landingpage.vercel.app/#lead">
+                        <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="pointer-events-none absolute h-0 w-0 opacity-0" aria-hidden="true">
+
+                        <div>
+                            <label for="name" class="mb-2 block text-sm font-semibold">שם מלא (אופציונלי)</label>
+                            <input id="name" name="name" type="text" class="w-full rounded-xl border border-slate-200 bg-white px-4 py-3 outline-none transition focus:border-accent focus:ring-2 focus:ring-accent/20" placeholder="איך נקרא לכם?">
+                        </div>
+
+                        <div>
+                            <label for="email" class="mb-2 block text-sm font-semibold">אימייל (אופציונלי)</label>
+                            <input id="email" name="email" type="email" class="w-full rounded-xl border border-slate-200 bg-white px-4 py-3 outline-none transition focus:border-accent focus:ring-2 focus:ring-accent/20" placeholder="yourname@company.com">
+                        </div>
+
+                        <div>
+                            <label for="about-you" class="mb-2 block text-sm font-semibold">ספרו לנו עליכם (אופציונלי)</label>
+                            <textarea id="about-you" name="about_you" rows="4" class="w-full rounded-xl border border-slate-200 bg-white px-4 py-3 outline-none transition focus:border-accent focus:ring-2 focus:ring-accent/20" placeholder="רקע, תחום עניין, מה תרצו לעשות איתנו..."></textarea>
+                        </div>
+
+                        <button type="submit" class="w-full rounded-full bg-gradient-to-l from-accent to-neon px-6 py-3 text-base font-bold text-white shadow-glow transition hover:-translate-y-0.5 hover:opacity-95">
+                            שלחו פרטים
+                        </button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="bg-white px-6 py-8 text-center text-sm text-soft md:px-10">
+        <div class="mb-3 flex items-center justify-center">
+            <div class="projo-mark text-[1.75rem] text-ink" role="img" aria-label="Projo">
+                <span class="pj-letter">P</span><span class="pj-letter">r</span><span class="pj-letter">o</span>
+                <span class="pj-j-stack">
+                    <svg class="pj-chevron" viewBox="0 0 24 14" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                        <path fill="currentColor" d="M12 2 L22 14 H2 Z"></path>
+                    </svg>
+                    <span class="pj-letter">j</span>
+                </span>
+                <span class="pj-letter">o</span>
+            </div>
         </div>
-        <h1 class="mb-6 font-heading text-5xl font-bold tracking-tight md:text-7xl">
-            הזמן שלכם שווה יותר. <br>
-            <span class="text-blue-400">תנו לנו לדאוג לביצוע.</span>
-        </h1>
-        <p class="mx-auto mb-10 max-w-2xl text-xl leading-relaxed text-slate-400">
-            אנחנו מקימים בימים אלו את המיזם שישנה את הדרך שבה עסקים עובדים עם פרילנסרים. גישה בלעדית לטאלנטים מובילים, ניהול פרויקטים צמוד, ומעטפת משפטית ופיננסית מלאה - כדי שאתם תוכלו להתמקד נטו בצמיחת העסק.
+        <p class="mb-1">
+            ליצירת קשר:
+            <a href="#lead" class="font-semibold text-ink hover:text-accent">השאירו פרטים בטופס</a>
         </p>
-        <a href="#contact" class="inline-block rounded-xl bg-white px-8 py-4 text-lg font-bold text-slate-900 shadow-xl shadow-blue-500/10 transition-transform hover:scale-105">
-            הגישו בקשה להצטרפות ל-50 הלקוחות הראשונים
-        </a>
-    </section>
-
-    <!-- Features -->
-    <section class="px-6 py-20">
-        <div class="mx-auto grid max-w-6xl gap-8 md:grid-cols-3">
-            <div class="glass rounded-3xl p-8 transition-all duration-300">
-                <div class="mb-6 flex h-12 w-12 items-center justify-center rounded-lg bg-blue-500/20 text-xl font-bold text-blue-400">01</div>
-                <h3 class="mb-4 text-xl font-bold">יחס אישי של שותפים</h3>
-                <p class="text-slate-400">כלקוחות מוקדמים, תקבלו ליווי אישי וצמוד בהגדרת המשימות, אפיון הצרכים ובחירת הטאלנטים המדויקים למידותיכם.</p>
-            </div>
-            <div class="glass rounded-3xl p-8 transition-all duration-300">
-                <div class="mb-6 flex h-12 w-12 items-center justify-center rounded-lg bg-indigo-500/20 text-xl font-bold text-indigo-400">02</div>
-                <h3 class="mb-4 text-xl font-bold">0% בירוקרטיה</h3>
-                <p class="text-slate-400">תשכחו מחוזים מסובכים, הוצאת חשבוניות ורדיפה אחרי פרילנסרים. אנחנו מנהלים את כל המעטפת עבורכם מא' ועד ת'.</p>
-            </div>
-            <div class="glass rounded-3xl p-8 transition-all duration-300">
-                <div class="mb-6 flex h-12 w-12 items-center justify-center rounded-lg bg-purple-500/20 text-xl font-bold text-purple-400">03</div>
-                <h3 class="mb-4 text-xl font-bold">תשלום בטוח מבוסס תוצאה</h3>
-                <p class="text-slate-400">מודל חדשני וחסר סיכון. התשלום שלכם נשמר בנאמנות במערכת ומשוחרר רק לאחר שאישרתם שהפרויקט הושלם לשביעות רצונכם.</p>
-            </div>
-        </div>
-    </section>
-
-    <!-- Contact Form -->
-    <section id="contact" class="px-6 py-20">
-        <div class="glass mx-auto max-w-xl rounded-[2.5rem] p-10">
-            <h2 class="mb-2 text-center text-3xl font-bold">הצטרפו למיזם</h2>
-            <p class="mb-8 text-center text-slate-400">השאירו פרטים ונחזור אליכם כדי לבדוק יחד התאמה למחזור הראשון של Projo.</p>
-
-            <form action="https://formspree.io/f/xwvyrgzk" method="POST" class="relative space-y-4 text-right">
-                <input type="hidden" name="_subject" value="Projo — בקשת התאמה מהדף נחיתה">
-                <input type="hidden" name="_next" value="https://clients-landingpage.vercel.app/#contact">
-                <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="pointer-events-none absolute h-0 w-0 opacity-0" aria-hidden="true">
-                <div>
-                    <label for="name" class="mb-1 mr-2 block text-sm font-medium text-slate-300">שם מלא</label>
-                    <input id="name" type="text" name="name" required class="w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 transition-colors focus:border-blue-500 focus:outline-none">
-                </div>
-                <div>
-                    <label for="email" class="mb-1 mr-2 block text-sm font-medium text-slate-300">אימייל</label>
-                    <input id="email" type="email" name="email" required class="w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 transition-colors focus:border-blue-500 focus:outline-none">
-                </div>
-                <div>
-                    <label for="phone" class="mb-1 mr-2 block text-sm font-medium text-slate-300">טלפון (אופציונלי)</label>
-                    <input id="phone" type="tel" name="phone" class="w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 transition-colors focus:border-blue-500 focus:outline-none">
-                </div>
-                <div>
-                    <label for="business" class="mb-1 mr-2 block text-sm font-medium text-slate-300">שם העסק ולינק לאתר / עמוד (אופציונלי)</label>
-                    <input id="business" type="text" name="business" class="w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 transition-colors focus:border-blue-500 focus:outline-none">
-                </div>
-                <div>
-                    <label for="needs" class="mb-1 mr-2 block text-sm font-medium text-slate-300">בכמה מילים, באיזה תחומים העסק שלכם זקוק לחיזוק? (פיתוח, עיצוב, אוטומציות וכו')</label>
-                    <textarea id="needs" name="needs" rows="3" required class="w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 transition-colors focus:border-blue-500 focus:outline-none"></textarea>
-                </div>
-                <button type="submit" class="w-full rounded-xl bg-blue-600 py-4 text-lg font-bold text-white shadow-lg shadow-blue-600/20 transition-all hover:bg-blue-500">
-                    שלחו בקשת התאמה
-                </button>
-            </form>
-        </div>
-    </section>
-
-    <footer class="py-10 text-center text-sm text-slate-500">
-        © 2026 Projo. כל הזכויות שמורות.
+        <p>© 2026 Projo. כל הזכויות שמורות.</p>
     </footer>
 
 </body>
