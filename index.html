@@ -4,9 +4,14 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projo | ההזדמנות שלכם לגדול חכם</title>
+    <meta name="description" content="גישה בלעדית לטאלנטים מובילים, ניהול פרויקטים צמוד, ומעטפת משפטית ופיננסית מלאה — כדי שתוכלו להתמקד בצמיחת העסק.">
+    <meta property="og:title" content="Projo | ההזדמנות שלכם לגדול חכם">
+    <meta property="og:description" content="מיזם שישנה את הדרך שבה עסקים עובדים עם פרילנסרים.">
+    <meta property="og:type" content="website">
+    <meta property="og:locale" content="he_IL">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600;700&family=Heebo:wght@300;400;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600;700&family=Heebo:wght@300;400;700&display=swap&subset=latin,hebrew" rel="stylesheet">
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
         tailwind.config = {
@@ -15,6 +20,9 @@
                     fontFamily: {
                         sans: ['Assistant', 'sans-serif'],
                         heading: ['Heebo', 'sans-serif'],
+                    },
+                    maxWidth: {
+                        container: '72rem',
                     },
                     animation: {
                         'fade-in-up': 'fadeInUp 0.8s ease-out forwards',
@@ -30,6 +38,9 @@
         }
     </script>
     <style>
+        :root {
+            color-scheme: dark;
+        }
         body {
             background: radial-gradient(circle at top right, #1e293b, #0f172a, #020617);
             color: #f8fafc;
@@ -47,88 +58,94 @@
 </head>
 <body class="font-sans antialiased selection:bg-blue-500/30">
 
-    <!-- Header -->
-    <nav class="fixed w-full z-50 glass py-4">
-        <div class="max-w-7xl mx-auto px-6 flex justify-between items-center">
-            <div class="text-2xl font-bold font-heading bg-gradient-to-l from-blue-400 to-indigo-400 bg-clip-text text-transparent">
+    <!-- Header (matches app/page.tsx nav) -->
+    <nav class="fixed z-50 w-full glass py-4">
+        <div class="mx-auto flex max-w-container items-center justify-between px-6">
+            <div class="bg-gradient-to-l from-blue-400 to-indigo-400 bg-clip-text font-heading text-2xl font-bold text-transparent">
                 Projo
             </div>
-            <a href="#contact" class="bg-blue-600 hover:bg-blue-500 text-white px-5 py-2 rounded-full font-semibold transition-all">הגשת מועמדות להצטרפות</a>
+            <a href="#contact" class="rounded-full bg-blue-600 px-5 py-2 font-semibold text-white transition-all hover:bg-blue-500">
+                הגשת מועמדות להצטרפות
+            </a>
         </div>
     </nav>
 
     <!-- Hero -->
-    <section class="pt-32 pb-20 px-6 text-center animate-fade-in-up">
-        <div class="inline-block bg-blue-500/20 border border-blue-500/30 text-blue-300 px-4 py-1.5 rounded-full text-sm font-semibold mb-6">
+    <section class="animate-fade-in-up px-6 pb-20 pt-32 text-center">
+        <div class="mb-6 inline-block rounded-full border border-blue-500/30 bg-blue-500/20 px-4 py-1.5 text-sm font-semibold text-blue-300">
             🚀 פותחים הרשמה למחזור הראשון
         </div>
-        <h1 class="text-5xl md:text-7xl font-bold font-heading mb-6 tracking-tight">
-            הזמן שלכם שווה יותר. <br><span class="text-blue-400">תנו לנו לדאוג לביצוע.</span>
+        <h1 class="mb-6 font-heading text-5xl font-bold tracking-tight md:text-7xl">
+            הזמן שלכם שווה יותר. <br>
+            <span class="text-blue-400">תנו לנו לדאוג לביצוע.</span>
         </h1>
-        <p class="text-xl text-slate-400 max-w-2xl mx-auto mb-10 leading-relaxed">
+        <p class="mx-auto mb-10 max-w-2xl text-xl leading-relaxed text-slate-400">
             אנחנו מקימים בימים אלו את המיזם שישנה את הדרך שבה עסקים עובדים עם פרילנסרים. גישה בלעדית לטאלנטים מובילים, ניהול פרויקטים צמוד, ומעטפת משפטית ופיננסית מלאה - כדי שאתם תוכלו להתמקד נטו בצמיחת העסק.
         </p>
-        <a href="#contact" class="inline-block bg-white text-slate-900 px-8 py-4 rounded-xl font-bold text-lg hover:scale-105 transition-transform shadow-xl shadow-blue-500/10">
+        <a href="#contact" class="inline-block rounded-xl bg-white px-8 py-4 text-lg font-bold text-slate-900 shadow-xl shadow-blue-500/10 transition-transform hover:scale-105">
             הגישו בקשה להצטרפות ל-50 הלקוחות הראשונים
         </a>
     </section>
 
     <!-- Features -->
-    <section class="py-20 px-6">
-        <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-8">
-            <div class="glass p-8 rounded-3xl transition-all duration-300">
-                <div class="w-12 h-12 bg-blue-500/20 rounded-lg flex items-center justify-center mb-6 text-blue-400 font-bold">01</div>
-                <h3 class="text-xl font-bold mb-4">יחס אישי של שותפים</h3>
+    <section class="px-6 py-20">
+        <div class="mx-auto grid max-w-6xl gap-8 md:grid-cols-3">
+            <div class="glass rounded-3xl p-8 transition-all duration-300">
+                <div class="mb-6 flex h-12 w-12 items-center justify-center rounded-lg bg-blue-500/20 text-xl font-bold text-blue-400">01</div>
+                <h3 class="mb-4 text-xl font-bold">יחס אישי של שותפים</h3>
                 <p class="text-slate-400">כלקוחות מוקדמים, תקבלו ליווי אישי וצמוד בהגדרת המשימות, אפיון הצרכים ובחירת הטאלנטים המדויקים למידותיכם.</p>
             </div>
-            <div class="glass p-8 rounded-3xl transition-all duration-300">
-                <div class="w-12 h-12 bg-indigo-500/20 rounded-lg flex items-center justify-center mb-6 text-indigo-400 font-bold">02</div>
-                <h3 class="text-xl font-bold mb-4">0% בירוקרטיה</h3>
+            <div class="glass rounded-3xl p-8 transition-all duration-300">
+                <div class="mb-6 flex h-12 w-12 items-center justify-center rounded-lg bg-indigo-500/20 text-xl font-bold text-indigo-400">02</div>
+                <h3 class="mb-4 text-xl font-bold">0% בירוקרטיה</h3>
                 <p class="text-slate-400">תשכחו מחוזים מסובכים, הוצאת חשבוניות ורדיפה אחרי פרילנסרים. אנחנו מנהלים את כל המעטפת עבורכם מא' ועד ת'.</p>
             </div>
-            <div class="glass p-8 rounded-3xl transition-all duration-300">
-                <div class="w-12 h-12 bg-purple-500/20 rounded-lg flex items-center justify-center mb-6 text-purple-400 font-bold">03</div>
-                <h3 class="text-xl font-bold mb-4">תשלום בטוח מבוסס תוצאה</h3>
+            <div class="glass rounded-3xl p-8 transition-all duration-300">
+                <div class="mb-6 flex h-12 w-12 items-center justify-center rounded-lg bg-purple-500/20 text-xl font-bold text-purple-400">03</div>
+                <h3 class="mb-4 text-xl font-bold">תשלום בטוח מבוסס תוצאה</h3>
                 <p class="text-slate-400">מודל חדשני וחסר סיכון. התשלום שלכם נשמר בנאמנות במערכת ומשוחרר רק לאחר שאישרתם שהפרויקט הושלם לשביעות רצונכם.</p>
             </div>
         </div>
     </section>
 
     <!-- Contact Form -->
-    <section id="contact" class="py-20 px-6">
-        <div class="max-w-xl mx-auto glass p-10 rounded-[2.5rem]">
-            <h2 class="text-3xl font-bold mb-2 text-center">הצטרפו למיזם</h2>
-            <p class="text-slate-400 text-center mb-8">השאירו פרטים ונחזור אליכם כדי לבדוק יחד התאמה למחזור הראשון של Projo.</p>
+    <section id="contact" class="px-6 py-20">
+        <div class="glass mx-auto max-w-xl rounded-[2.5rem] p-10">
+            <h2 class="mb-2 text-center text-3xl font-bold">הצטרפו למיזם</h2>
+            <p class="mb-8 text-center text-slate-400">השאירו פרטים ונחזור אליכם כדי לבדוק יחד התאמה למחזור הראשון של Projo.</p>
 
-            <form action="https://formspree.io/f/YOUR_ID_HERE" method="POST" class="space-y-4 text-right">
+            <form action="https://formspree.io/f/xwvyrgzk" method="POST" class="relative space-y-4 text-right">
+                <input type="hidden" name="_subject" value="Projo — בקשת התאמה מהדף נחיתה">
+                <input type="hidden" name="_next" value="https://clients-landingpage.vercel.app/#contact">
+                <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" class="pointer-events-none absolute h-0 w-0 opacity-0" aria-hidden="true">
                 <div>
-                    <label class="block text-sm font-medium mb-1 mr-2 text-slate-300">שם מלא</label>
-                    <input type="text" name="name" required class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-blue-500 transition-colors">
+                    <label for="name" class="mb-1 mr-2 block text-sm font-medium text-slate-300">שם מלא</label>
+                    <input id="name" type="text" name="name" required class="w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 transition-colors focus:border-blue-500 focus:outline-none">
                 </div>
                 <div>
-                    <label class="block text-sm font-medium mb-1 mr-2 text-slate-300">אימייל</label>
-                    <input type="email" name="email" required class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-blue-500 transition-colors">
+                    <label for="email" class="mb-1 mr-2 block text-sm font-medium text-slate-300">אימייל</label>
+                    <input id="email" type="email" name="email" required class="w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 transition-colors focus:border-blue-500 focus:outline-none">
                 </div>
                 <div>
-                    <label class="block text-sm font-medium mb-1 mr-2 text-slate-300">טלפון (אופציונלי)</label>
-                    <input type="tel" name="phone" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-blue-500 transition-colors">
+                    <label for="phone" class="mb-1 mr-2 block text-sm font-medium text-slate-300">טלפון (אופציונלי)</label>
+                    <input id="phone" type="tel" name="phone" class="w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 transition-colors focus:border-blue-500 focus:outline-none">
                 </div>
                 <div>
-                    <label class="block text-sm font-medium mb-1 mr-2 text-slate-300">שם העסק ולינק לאתר / עמוד (אופציונלי)</label>
-                    <input type="text" name="business" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-blue-500 transition-colors">
+                    <label for="business" class="mb-1 mr-2 block text-sm font-medium text-slate-300">שם העסק ולינק לאתר / עמוד (אופציונלי)</label>
+                    <input id="business" type="text" name="business" class="w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 transition-colors focus:border-blue-500 focus:outline-none">
                 </div>
                 <div>
-                    <label class="block text-sm font-medium mb-1 mr-2 text-slate-300">בכמה מילים, באיזה תחומים העסק שלכם זקוק לחיזוק? (פיתוח, עיצוב, אוטומציות וכו')</label>
-                    <textarea name="needs" rows="3" class="w-full bg-white/5 border border-white/10 rounded-xl px-4 py-3 focus:outline-none focus:border-blue-500 transition-colors"></textarea>
+                    <label for="needs" class="mb-1 mr-2 block text-sm font-medium text-slate-300">בכמה מילים, באיזה תחומים העסק שלכם זקוק לחיזוק? (פיתוח, עיצוב, אוטומציות וכו')</label>
+                    <textarea id="needs" name="needs" rows="3" required class="w-full rounded-xl border border-white/10 bg-white/5 px-4 py-3 transition-colors focus:border-blue-500 focus:outline-none"></textarea>
                 </div>
-                <button type="submit" class="w-full bg-blue-600 hover:bg-blue-500 text-white font-bold py-4 rounded-xl shadow-lg shadow-blue-600/20 transition-all text-lg">
+                <button type="submit" class="w-full rounded-xl bg-blue-600 py-4 text-lg font-bold text-white shadow-lg shadow-blue-600/20 transition-all hover:bg-blue-500">
                     שלחו בקשת התאמה
                 </button>
             </form>
         </div>
     </section>
 
-    <footer class="py-10 text-center text-slate-500 text-sm">
+    <footer class="py-10 text-center text-sm text-slate-500">
         © 2026 Projo. כל הזכויות שמורות.
     </footer>
 
